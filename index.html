@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="fr-ca">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La LNH — Ligue nationale de hockey — TP2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Roboto:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main>
+      <header>
+        <div class="barre-haut">
+          <nav>
+            <a href="#presentation">Présentation</a>
+            <a href="#statistiques">Conférences et trophée</a>
+            <a href="#galerie">Galerie et vidéo</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <a
+            class="lien-github"
+            href="https://ton-identifiant.github.io/tp2-lnh/"
+            target="_blank"
+            rel="noopener"
+            >Voir sur GitHub Pages</a
+          >
+        </div>
+        <h1>La Ligue nationale de hockey (LNH)</h1>
+        <p>Les franchises, les séries éliminatoires et la coupe Stanley</p>
+      </header>
+
+      
+      <section id="presentation" class="style-section">
+        <div class="cont-h2-p">
+          <h2>Présentation de la LNH</h2>
+          <p>
+            Fondée en 1917 à Montréal, la Ligue nationale de hockey (LNH)
+            réunit des équipes professionnelles d'Amérique du Nord. Au terme de
+            la saison régulière, les meilleures formations s'affrontent lors des
+            séries éliminatoires pour remporter la coupe Stanley.
+          </p>
+          <p>
+            La ligue est divisée en deux conférences — l'Association de l'Est
+            et l'Association de l'Ouest — chacune regroupant deux sections.
+          </p>
+        </div>
+
+        <figure class="cont-img">
+          <img
+            src="images/patinoire-centre-bell.jpg"
+            alt="Patinoire de hockey éclairée avant un match de la LNH"
+          />
+          <figcaption class="legende-photo">L'ambiance d'un match de la LNH</figcaption>
+        </figure>
+      </section>
+
+      
+      <section id="statistiques" class="style-section">
+        <div class="cont-h2-p">
+          <h2>Organisation des conférences de la LNH</h2>
+          <p>
+            Les équipes de la LNH sont réparties entre deux conférences et
+            quatre sections afin d'organiser le calendrier et les séries
+            éliminatoires.
+          </p>
+
+          <table>
+            <caption>
+              Conférences et sections de la LNH
+            </caption>
+            <thead>
+              <tr>
+                <th>Conférence</th>
+                <th>Sections</th>
+                <th>Objectif en fin de saison</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Association de l'Est</td>
+                <td>Métropolitaine et Atlantique</td>
+                <td>Qualifier les meilleures équipes pour les séries</td>
+              </tr>
+              <tr>
+                <td>Association de l'Ouest</td>
+                <td>Centrale et Pacifique</td>
+                <td>Qualifier les meilleures équipes pour les séries</td>
+              </tr>
+              <tr>
+                <td>Finale de la coupe Stanley</td>
+                <td>Champion de l'Est contre champion de l'Ouest</td>
+                <td>Remporter la coupe Stanley</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3">Ligue nationale de hockey — Automne 2026</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      
+      <section id="galerie" class="style-section section-galerie">
+        <h2>Galerie LNH et vidéo</h2>
+        <p>
+          Survolez une petite image à gauche pour afficher sa version agrandie à
+          droite.
+        </p>
+
+        <div id="cont-grid">
+          <div class="colonne-miniatures">
+            <div class="item-galerie">
+              <img
+                class="miniature"
+                src="images/gardien loin.avif"
+                alt="Gardien de but sur la glace lors d'un match"
+              />
+              <div class="aperçu-grand">
+                <img
+                  src="images/gardien proche.jpeg"
+                  alt="Version agrandie d'un gardien de but sur la glace"
+                />
+                <p>La précision devant le filet fait la différence en LNH.</p>
+              </div>
+            </div>
+
+            <div class="item-galerie">
+              <img
+                class="miniature"
+                src="images/action loin.avif"
+                alt="Joueurs de hockey en pleine action sur la glace"
+              />
+              <div class="aperçu-grand">
+                <img
+                  src="images/action-proche.jpg"
+                  alt="Version agrandie de joueurs en action sur la glace"
+                />
+                <p>Des échanges rapides et une grande intensité physique.</p>
+              </div>
+            </div>
+
+            <div class="item-galerie">
+              <img
+                class="miniature"
+                src="images/mise au jeu loin.jpg"
+                alt="Mise au jeu sur la patinoire"
+              />
+              <div class="aperçu-grand">
+                <img
+                  src="images/mise au jeu proche.webp"
+                  alt="Version agrandie d'une mise au jeu"
+                />
+                <p>Chaque mise au jeu donne le ton à la séquence.</p>
+              </div>
+            </div>
+
+            <div class="item-galerie">
+              <img
+                class="miniature"
+                src="images/patinoire loin.avif"
+                alt="Gradins et patinoire d'un amphithéâtre de hockey"
+              />
+              <div class="aperçu-grand">
+                <img
+                  src="images/patinoire proche.webp"
+                  alt="Version agrandie de l'amphithéâtre de hockey"
+                />
+                <p>Les grands amphithéâtres accueillent les partisans de la LNH.</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="zone-agrandie">
+            <p>Pointez une miniature à gauche pour voir l'image en grand ici.</p>
+          </aside>
+        </div>
+
+        <div class="conteneur-video">
+       <h3>Moments et actualités de la LNH</h3>
+       <iframe
+        src="https://www.youtube.com/embed/wlEL_vBOSpQ"
+        title="Best Goals of the 2025-26 NHL Season"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+       ></iframe>
+       </div>
+      </section>
+
+      
+      <section id="contact" class="style-section">
+        <form action="#" method="post" class="formulaire-contact">
+          <h2>Écrire à propos de la LNH</h2>
+
+          <div class="champ">
+            <label for="nom">Nom complet :</label>
+            <input
+              type="text"
+              id="nom"
+              name="nom"
+              placeholder="Ex. Marc-Antoine Gagnon"
+              required
+            />
+          </div>
+
+          <div class="champ">
+            <label for="courriel">Adresse courriel :</label>
+            <input
+              type="email"
+              id="courriel"
+              name="courriel"
+              placeholder="marc.gagnon@exemple.ca"
+              required
+            />
+          </div>
+
+          <div class="champ">
+            <label for="sujet">Sujet :</label>
+            <select id="sujet" name="sujet">
+              <option value="equipes">Équipes et conférences de la LNH</option>
+              <option value="series">Séries éliminatoires et coupe Stanley</option>
+              <option value="autre">Autre commentaire</option>
+            </select>
+          </div>
+
+          <div class="champ">
+            <label for="message">Message :</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Écrire votre message ici..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit">Envoyer</button>
+        </form>
+      </section>
+
+      
+      <footer>
+        <div id="menu">
+          <a href="#presentation">Présentation</a>
+          <a href="#statistiques">Conférences et trophée</a>
+          <a href="#galerie">Galerie et vidéo</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div id="sources">
+          <p>Sources des informations :</p>
+          <a href="https://www.nhl.com/fr" target="_blank" rel="noopener"
+            >Site officiel de la LNH (NHL.com)</a
+          >
+          <a
+            href="https://records.nhl.com/"
+            target="_blank"
+            rel="noopener"
+            >NHL Records — Histoire et trophées</a
+          >
+        </div>
+
+        <div id="reseaux">
+          <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+            <ion-icon name="logo-facebook"></ion-icon>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+            <ion-icon name="logo-instagram"></ion-icon>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+            <ion-icon name="logo-youtube"></ion-icon>
+          </a>
+        </div>
+      </footer>
+    </main>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
